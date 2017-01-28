@@ -1,1 +1,1 @@
-Welcome to the SwissConfederation.WebStarter wiki!
+[Why this project?](Welcome-to-the-SwissConfederation.WebStarter-wiki!)
