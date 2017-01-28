@@ -2,4 +2,6 @@ The goal of this project is to challenge Neos by integrating the admin.ch styleg
 
 # Articles Draft
 
-- [Create a wrapping Fusion object](Create a wrapping Fusion object)
+- [A simple Fusion object to generate the site title](generating-site-title)
+- [Create a wrapping Fusion object](wrapping-fusion-object)
+- [The idea behind a query Fusion object](query-fusion-object)
