@@ -1,0 +1,1 @@
+In Neos CMS you can create content and document type. Let's start with a simple and common requirement for a website. The Homepage is a special page, it require a custom layout, so in Neos terminology it deserves a custom Node Type.
