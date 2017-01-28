@@ -2,7 +2,7 @@ The goal of this project is to challenge Neos by integrating the admin.ch styleg
 
 # Articles Draft
 
-- [Create your first custom document type](custom-document-type)
+- [Create your first custom document type](Create-your-first-custom-document-type)
 - [How to use a custom Fusion object to handle custom document type](document-finder)
 - [A simple Fusion object to generate the site title](generating-site-title)
 - [Create a wrapping Fusion object](wrapping-fusion-object)
